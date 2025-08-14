@@ -1,6 +1,6 @@
 # CREATING-VIEWS
 
-# Creating Views – School Database Example
+## Creating Views – School Database
 
 ## Overview
 
